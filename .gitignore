@@ -1,0 +1,22 @@
+# 모든 경로의 node_modules 및 가상환경 무조건 제외
+**/node_modules/
+**/.venv/
+**/venv/
+**/env/
+dist/
+.pnpm-store/
+
+# Mac OS 시스템 파일 및 환경 변수 파일 제외
+.DS_Store
+.env
+
+# 모델 가중치 및 대용량 파일 제외
+**/final/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.png
+*.jpg
+*.jpeg
+*.dylib
